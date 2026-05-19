@@ -3,7 +3,57 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <title>Index</title>
   </head>
-  <body></body>
+  <body>
+    <!-- Header -->
+    <header class="menu">
+      <!-- Logo -->
+      <div class="logo-container">
+        <a href="index.html">
+          <img src="img/dankort.svg" alt="logo" class="logo-icon" />
+        </a>
+      </div>
+
+      <!-- Desktop links -->
+      <div class="link-container">
+        <a href="index.html">Dankort</a>
+        <a href="oremaerket.html">Øremærket</a>
+        <a href="impact.html">Min impact</a>
+      </div>
+
+      <!-- Burger-menu -->
+      <nav class="burgermenu-container">
+        <button class="burgermenu-knap" type="button" aria-label="Åben menu">
+          <img src="img/burger.svg" alt="burger menu" class="burgermenu-icon" />
+        </button>
+      </nav>
+    </header>
+
+    <!-- Menuen - under header -->
+    <div class="slide-nav" id="site-slide-nav" aria-hidden="true">
+      <!-- Mørk / sløret -->
+      <div class="overlay-bg" data-close></div>
+
+      <!-- Menu indhold -->
+      <nav class="slidemenu-content" aria-label="Primær navigation">
+        <button class="close-menu" aria-label="Luk menu">✕</button>
+        <ul>
+          <li><a href="index.html">Dankort</a></li>
+          <li><a href="oremaerket.html">Øremærket</a></li>
+          <li><a href="impact.html">Min impact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <main>hej</main>
+    <footer>footer</footer>
+    <script src="javascript/header.js"></script>
+  </body>
 </html>
