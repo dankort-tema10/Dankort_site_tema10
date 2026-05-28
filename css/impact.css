@@ -5,9 +5,19 @@ body {
 }
 
 .impact_hero-img {
-  width: 100%;
+  max-width: 100%;
+  height: auto;
   display: block;
-  border-radius: 24px;
+}
+
+.impact-hero {
+  padding: 20px;
+}
+
+.impact-intro-text h1 {
+  font-weight: 800;
+  font-size: 25px;
+  padding: 0px 20px;
 }
 
 /* Card grid layout */
@@ -20,9 +30,9 @@ body {
 }
 
 .impact-card {
-  background: #fff;
+  margin: 0px 20px;
   border: 6px solid #d9d9d9;
-  border-radius: 20px;
+  border-radius: 15px;
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -42,8 +52,8 @@ body {
 }
 
 .impact-card-icon {
-  width: 80px;
-  height: 80px;
+  width: 90px;
+  height: 90px;
   display: block;
 }
 
@@ -85,7 +95,7 @@ body {
   font-size: 1.1rem;
   font-weight: 700;
   border: none;
-  border-radius: 10px;
+  border-radius: 20px;
   padding: 10px 28px;
   margin-top: 12px;
   cursor: pointer;
@@ -106,6 +116,21 @@ body {
   font-family: "Raleway", Arial, sans-serif;
   color: #1e1e1e;
   line-height: 1.8;
+}
+
+.hvordan-section {
+  text-align: center;
+}
+
+.hvordan-section h2 {
+  font-weight: 800;
+  font-size: 40px;
+  padding-top: 20px;
+}
+
+.hvordan-section p {
+  font-weight: 250;
+  padding: 0px 50px;
 }
 
 @media (max-width: 900px) {
@@ -140,7 +165,6 @@ body {
   display: flex;
   align-items: stretch;
   background: #d9d9d9;
-  border-radius: 12px;
   margin: 48px auto 0 auto;
   max-width: 1900px;
   width: 98vw;
@@ -250,13 +274,9 @@ body {
 }
 .floating-img {
   border-radius: 20px;
-  box-shadow:
-    0 8px 32px 0 rgba(30, 30, 30, 0.1),
-    0 1.5px 6px 0 rgba(30, 30, 30, 0.08);
   object-fit: cover;
   position: relative;
   z-index: 1;
-  background: transparent;
   border: none;
 }
 .floating-img-left {
@@ -361,9 +381,6 @@ body {
   height: 220px;
   border-radius: 20px;
   object-fit: cover;
-  box-shadow:
-    0 8px 32px 0 rgba(30, 30, 30, 0.1),
-    0 1.5px 6px 0 rgba(30, 30, 30, 0.08);
 }
 @media (max-width: 900px) {
   .del-impact-section {
