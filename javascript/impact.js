@@ -16,14 +16,22 @@ console.log(data);
 // Finder HTML-elementet med id="cards"
 const cardsContainer = document.getElementById("cards");
 
-// Gennemgår alle rækker fra databasen og opretter et kort for hver række
+// Render cards in a 2x2 grid
+cardsContainer.innerHTML = '<div class="impact-cards-grid"></div>';
+const grid = cardsContainer.querySelector(".impact-cards-grid");
+
 data.forEach((item) => {
-  cardsContainer.innerHTML += `
-    <article class="card">
-      <img src="${item.icon}" alt="${item.cardname}">
-      <h2>${item.cardname}</h2>
-      <p>${item.description}</p>
-      <h3>${item.value}</h3>
-    </article>
+  grid.innerHTML += `
+    <div class="impact-card">
+      <div class="impact-card-left">
+        <img src="${item.icon}" alt="${item.cardname}" class="impact-card-icon" />
+        <div class="impact-card-value">${item.value}</div>
+      </div>
+      <div class="impact-card-right">
+        <div class="impact-card-title">${item.cardname}</div>
+        <div class="impact-card-desc">${item.description}</div>
+        <button class="impact-card-btn">LÆS MERE</button>
+      </div>
+    </div>
   `;
 });

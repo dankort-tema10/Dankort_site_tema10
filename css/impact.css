@@ -1,8 +1,388 @@
-.card img {
-  width: 50px;
-  height: 50px;
+body {
+  background: #f5f5f5;
+  font-family: "Raleway", Arial, sans-serif;
+  color: #1e1e1e;
+}
+
+.impact_hero-img {
+  width: 100%;
+  display: block;
+  border-radius: 24px;
+}
+
+/* Card grid layout */
+.impact-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto 48px auto;
+}
+
+.impact-card {
+  background: #fff;
+  border: 6px solid #d9d9d9;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 40px 48px;
+  gap: 32px;
+  min-height: 220px;
+  box-sizing: border-box;
+}
+
+.impact-card-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  gap: 18px;
+}
+
+.impact-card-icon {
+  width: 80px;
+  height: 80px;
   display: block;
 }
 
-.card {
+.impact-card-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  font-family: "Raleway", Arial, sans-serif;
+  color: #1e1e1e;
+  margin: 0;
+}
+
+.impact-card-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.impact-card-title {
+  font-size: 2rem;
+  font-weight: 800;
+  font-family: "Raleway", Arial, sans-serif;
+  margin: 0 0 8px 0;
+  color: #1e1e1e;
+}
+
+.impact-card-desc {
+  font-size: 1.15rem;
+  font-family: "Raleway", Arial, sans-serif;
+  color: #1e1e1e;
+  margin: 0 0 16px 0;
+}
+
+.impact-card-btn {
+  background: #e21e27;
+  color: #fff;
+  font-family: "Raleway", Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 28px;
+  margin-top: 12px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.2s;
+  align-self: flex-start;
+}
+.impact-card-btn:hover {
+  background: #b81a20;
+}
+
+.impact-intro-text {
+  margin: 48px auto 32px auto;
+  max-width: 900px;
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 800;
+  font-family: "Raleway", Arial, sans-serif;
+  color: #1e1e1e;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .impact-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 0 8px;
+    max-width: 98vw;
+  }
+  .impact-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px 10px;
+    min-height: 120px;
+  }
+  .impact-card-left {
+    flex-direction: row;
+    min-width: unset;
+    gap: 16px;
+  }
+  .impact-card-icon {
+    width: 48px;
+    height: 48px;
+  }
+  .impact-intro-text {
+    font-size: 1.2rem;
+    margin: 32px 8px 20px 8px;
+  }
+}
+
+.hvordan-section {
+  display: flex;
+  align-items: stretch;
+  background: #d9d9d9;
+  border-radius: 12px;
+  margin: 48px auto 0 auto;
+  max-width: 1900px;
+  width: 98vw;
+  box-sizing: border-box;
+  padding: 48px 48px 48px 48px;
+  gap: 48px;
+}
+
+.hvordan-text {
+  flex: 1 1 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.hvordan-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 0 0 18px 0;
+  color: #1e1e1e;
+}
+
+.hvordan-desc {
+  font-size: 1.5rem;
+  color: #1e1e1e;
+  margin: 0;
+  font-family: "Raleway", Arial, sans-serif;
+}
+
+.hvordan-img {
+  flex: 1 1 40%;
+  max-width: 500px;
+  border-radius: 0 48px 48px 0;
+  object-fit: cover;
+  height: 100%;
+  min-width: 220px;
+}
+
+@media (max-width: 900px) {
+  .hvordan-section {
+    flex-direction: column;
+    padding: 16px 8px;
+    gap: 16px;
+    width: 100vw;
+    max-width: 100vw;
+  }
+  .hvordan-title {
+    font-size: 2rem;
+  }
+  .hvordan-desc {
+    font-size: 1.1rem;
+  }
+  .hvordan-img {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 0 0 32px 32px;
+    min-width: unset;
+    height: 220px;
+  }
+}
+
+/* Section: DKMap */
+.dkmap-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 64px 0 0 0;
+}
+
+.dkmap-img {
+  max-width: 700px;
+  width: 80vw;
+  height: auto;
+  display: block;
+  margin: 0 auto 24px auto;
+}
+
+.dkmap-caption {
+  font-weight: bold;
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+@media (min-width: 900px) {
+  .dkmap-img {
+    max-width: 700px;
+    width: 100%;
+  }
+  .dkmap-caption {
+    font-size: 3rem;
+  }
+}
+
+.floating-images-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
+  margin: 0 auto 120px auto;
+  width: 100%;
+  max-width: 1100px;
+  position: relative;
+  z-index: 1;
+}
+.floating-img {
+  border-radius: 20px;
+  box-shadow:
+    0 8px 32px 0 rgba(30, 30, 30, 0.1),
+    0 1.5px 6px 0 rgba(30, 30, 30, 0.08);
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
+  background: transparent;
+  border: none;
+}
+.floating-img-left {
+  width: 340px;
+  height: 200px;
+  margin-top: 0;
+}
+.floating-img-center {
+  width: 400px;
+  height: 260px;
+  margin-top: 60px;
+  z-index: 2;
+}
+.floating-img-right {
+  width: 240px;
+  height: 320px;
+  margin-top: 0;
+}
+@media (max-width: 900px) {
+  .floating-images-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    max-width: 100vw;
+  }
+  .floating-img-left,
+  .floating-img-center,
+  .floating-img-right {
+    width: 90vw;
+    max-width: 400px;
+    height: auto;
+    margin-top: 0;
+  }
+}
+
+/* Section: Del din impact */
+.del-impact-section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 48px;
+  max-width: 1100px;
+  margin: 0 auto 64px auto;
+  width: 100%;
+}
+.del-impact-left {
+  flex: 1 1 0;
+  max-width: 370px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin-top: 12px;
+}
+.del-impact-left h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0 0 12px 0;
+  font-family: "Raleway", Arial, sans-serif;
+}
+.del-impact-left p {
+  font-size: 1.2rem;
+  margin: 0 0 28px 0;
+  color: #1e1e1e;
+  font-family: "Raleway", Arial, sans-serif;
+  line-height: 1.18;
+}
+.del-impact-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.del-impact-btn {
+  background: #e21e27;
+  color: #fff;
+  font-family: "Raleway", Arial, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 22px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.2s;
+}
+.del-impact-btn:hover {
+  background: #b81a20;
+}
+.del-impact-icons {
+  height: 38px;
+  width: auto;
+  display: inline-block;
+}
+.del-impact-right {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+.del-impact-img {
+  width: 340px;
+  height: 220px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow:
+    0 8px 32px 0 rgba(30, 30, 30, 0.1),
+    0 1.5px 6px 0 rgba(30, 30, 30, 0.08);
+}
+@media (max-width: 900px) {
+  .del-impact-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    max-width: 100vw;
+  }
+  .del-impact-left {
+    max-width: 100vw;
+    align-items: center;
+    text-align: center;
+  }
+  .del-impact-right {
+    justify-content: center;
+  }
+  .del-impact-img {
+    width: 90vw;
+    max-width: 400px;
+    height: auto;
+  }
 }
