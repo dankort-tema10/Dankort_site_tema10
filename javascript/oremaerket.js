@@ -1,37 +1,26 @@
+// URL til Supabase-tabellen
+const endpoint =
+  "https://lattoiauszszhtwsxzyw.supabase.co/rest/v1/Virksomheder?";
 
-const slider = document.querySelector(".slider");
-const slides = document.querySelector(".slides");
-const images = slides ? slides.querySelectorAll("img") : [];
-const nextBtn = document.querySelector(".next");
-const prevBtn = document.querySelector(".prev");
-let index = 0;
+// Opretter indstillinger til forespørgslen
+const options = {
+  headers: {
+    apikey: "sb_publishable_CNQM-r-sGps8JuWjFslScg_Z2GRkmkq",
+  },
+};
 
-function showSlide() {
-  if (!slides || !slider) return;
-  const slideWidth = slider.clientWidth;
-  slides.style.transform = `translateX(-${index * slideWidth}px)`;
-}
+// Henter data fra Supabase
+const data = await fetch(endpoint, options).then((response) => response.json());
+console.log(data);
 
-window.addEventListener("resize", showSlide);
+// Finder HTML-elementet med id="cards"
+const cardsContainer = document.getElementById("partner-cards");
 
-if (nextBtn) {
-  nextBtn.addEventListener("click", () => {
-    index++;
-    if (index >= images.length) {
-      index = 0;
-    }
-    showSlide();
-  });
-}
-
-if (prevBtn) {
-  prevBtn.addEventListener("click", () => {
-    index--;
-    if (index < 0) {
-      index = images.length - 1;
-    }
-    showSlide();
-  });
-}
-
-showSlide();
+// Gennemgår alle rækker fra databasen og opretter et kort for hver række
+data.forEach((item) => {
+  cardsContainer.innerHTML += `
+    <article class="card">
+      <img src="${item.logo}" alt="${item.cardname}">
+    </article>
+  `;
+});

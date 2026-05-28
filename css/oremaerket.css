@@ -1,360 +1,238 @@
-
-
-html, body {
-  overflow-x: hidden;
+.ore1 {
+  position: relative;
+  padding: 30px 30px 0px 30px;
 }
 
-body a{
-  text-decoration: none;
-  color: black;
-}
-
-@media (max-width: 768px) {
-}
- .ore1 .title-box {
-    font-size: 0.7rem;
-    left: 20px;
-    top: 25px;
-  }
-
-  .ore1 {
-    padding-top: 30px;
-  }
-
-.ore2 img {
-    width: 80%;
-    height: auto;
-  }
-
-  .ore2 {
-    grid-template-columns: 1fr 1fr;
-    text-align: left;
-    font-size: 0.7rem;
-  }
-
-  .ore2-container{
-position: relative;
-left: -20px;
-  }
-
-  .ore2 h1 {
-    padding-bottom: 10px;
-  }
-
-
-  .ore3 {
-    background-image: url("../img/rødfirkant.webp");
-    background-repeat: no-repeat;
-    background-position: center center;
-    background-size: contain;
-      padding: 40px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    font-size: 0.4rem;
-    margin-top: 50px;
-    margin-bottom: 50px;
-    margin-left: 20px;
-    margin-right: 20px;
-  }
-
-  .ore3-container {
-    position: relative;
-    left: -20px;
-  }
-
-  .ore3 ul{
-    position: relative;
-    top: -10px;
-  }
-
-  .ore3 img{
-    width: 80%;
-    height: auto;
-  }
-
-  .ore3-profil{
-    background: white;
-    display: block;
-    height: fit-content;
-    text-align: center;
-    width: fit-content;
-    max-width: 100px;
-      padding: 10px;
-      position: relative;
-      top: 20px;
-      font-size: 0.3rem;
-  }
-
-  .ore3 h2{
-    font-size: 0.9rem;
-    position: relative;
-    left: -10px;
-  }
-
-  .ore3 h1{
-    font-size: 0.6rem;
-    position: relative;
-    top: 10px;
-  }
-
-  .ore3 h3{
-    font-size: 0.7rem;
-  }
-
-  .ore3 button{
-    font-size: 0.5rem;
-    padding: 5px 10px;
-    position: relative;
-    top: -10px;
-    left  : -6px;
-  }
-
-
-.ore4 img {
-    width: 100%;
-    height: auto;
-  }
-
-  .ore4 {
-    grid-template-columns: 1fr 1fr;
-    text-align: left;
-    font-size: 0.6rem;
-    padding: 20px 0px 20px 20px;
-    gap: 20px;
-  }
-
-  .ore4-container{
-    position: relative;
-    left: 0;
-  }
-
-  .ore4 h1 {
-    padding-bottom: 10px;
-  }
-
-  .ore4 img{
-    justify-self: end;
-  }
-
-
-/* Desktop styles */
-@media (min-width: 768px) {
-}
-
-/* ore1 */
 .ore1 img {
   width: 100%;
-  height: auto;
+  object-fit: cover;
   display: block;
 }
 
-.ore1 {
-  position: relative;
-display: block;
-margin: 0 auto;
-max-width: 90%;
-padding-top: 100px;  
+.title-box {
+  position: absolute;
+  top: 35px;
+  left: 60px;
 }
 
-.ore1 .title-box {
-  position:absolute;
-    left: 50px;
-    top: 80px;
-  font-size: 34px;
+.title-box h1 {
+  font-size: 45px;
+  line-height: 0.9;
+  max-width: 300px;
+  margin: 0;
+  font-weight: 800;
 }
-
 
 /* ore2 */
 .ore2 {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 40px;
   align-items: center;
-  padding-top: 100px;
+  padding-top: 20px;
   font-size: 32px;
 }
 
 .ore2 h1 {
+  font-size: 38px;
   padding-bottom: 20px;
+  font-weight: 800;
+}
+
+.ore2 p {
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 250;
 }
 
 .ore2 img {
-  width: 80%;
+  width: 100%;
   height: 60%;
-  border-top-right-radius: 25px;
-  border-bottom-right-radius: 25px;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
   object-fit: cover;
 }
-
-
-/* ore3 */
-.ore3 {
-  background-image: url("../img/rødfirkant.webp");
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: 90% auto;
-  padding: 200px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-}
-
-.ore3 h1{
-  font-size: 32px;
+.ore3 h1 {
+  font-size: 25px;
   position: relative;
   margin-bottom: 40px;
 }
 
-.ore3 h2{ 
-  font-size: 55px;
+.ore3 h2 {
+  font-size: 35px;
   background: white;
   border-radius: 15px;
   width: fit-content;
   padding: 10px;
 }
 
-.ore3-container{
+.ore3 {
+  background-image: url("../img/Redbackground.svg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  padding: 30px;
+  margin: 20px;
+  border-radius: 15px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.ore3-container {
   position: relative;
-  left:-60px;
+  left: 0;
 }
 
-.ore3 ul{
-  padding: 0;
-  margin: 20px 0;
-  font-size: 18px;
-}
-
-.ore3-profil{
-  background: white;
-  display: flex; 
-text-align: center;
-  max-width: 200px;
-  padding: 20px;
-  flex-direction: column;
-  align-items: center;
-  border-radius: 25px;
-  margin-left: 150px;
-}
-
-.ore3-profil img{
-  width: 100%;
-  height: auto;
-}
-
-.ore3-profil h3{
-  font-size: 25px;
-  padding-top: 10px;
-} 
-
-.ore3 h1, ul{
+.ore3 h1 {
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
   color: white;
 }
 
-.ore3 button{
-  background-color: white;
-  color: black;
-  font-weight: bold;
-  font-family: 'Raleway', sans-serif;
-  border: none;
-  border-radius: 25px;
-  padding: 10px 20px;
-  font-size: 25px;
-  cursor: pointer;
-  position: relative;
-  top: 0px;
-  left: -20px;
+.ore3 h2 {
+  font-size: 2rem;
+  background: white;
+  border-radius: 15px;
+  width: fit-content;
+  padding: 12px 18px;
+  margin-bottom: 20px;
 }
 
+.ore3 ul {
+  padding-left: 20px;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: white;
+}
+
+.ore3-profil {
+  background: white;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  width: 180px;
+  height: 220px;
+
+  border-radius: 15px;
+
+  justify-self: center;
+}
+
+.ore3-profil img {
+  width: 90px;
+  height: auto;
+}
+
+.ore3-profil h3 {
+  font-size: 1rem;
+  padding-top: 10px;
+  color: #000000;
+  text-decoration: none;
+}
+
+.ore3 button {
+  background-color: #ffffff;
+  border: none;
+  padding: 9px 17px;
+  color: #000000;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-top: 20px;
+}
+
+.ore3-profil a {
+  text-decoration: none;
+  color: black;
+}
 
 /* ore4 */
-.ore4 img{
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-
-.ore4{
-  background: #D9D9D9;
-  padding: 40px 0px 40px 110px;
-   display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  font-size: 22px;
-}
-
-.ore4 h1{
-  padding-bottom: 20px;
-}
-
 .ore4 img {
-  justify-self: end;
-  width: 80%;
-  height: auto;
-  border-top-left-radius: 25px;
-  border-bottom-left-radius: 25px;
+  width: 100%;
+  height: 60%;
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+  object-fit: cover;
 }
 
+.ore4 {
+  background-color: #d9d9d9;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 30px 0px 30px 30px;
+  font-size: 32px;
+  margin-top: 70px;
+}
+
+.ore4 p {
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 250;
+}
+
+.ore4 h1 {
+  font-size: 35px;
+  padding-bottom: 20px;
+  font-weight: 800;
+  line-height: 1;
+}
 
 /*ore5*/
-.ore5{
+.ore5 {
   text-align: center;
-  font-size:26px;
-  padding: 100px 50px;
+  padding: 70px 50px;
 }
 
-.ore5 .illustration{
+.ore5 h1 {
+  font-size: 45px;
+  font-weight: 800;
+}
+
+.ore5 .illustration {
   width: 100%;
   height: auto;
-  margin-top: 100px;
-  margin-bottom: 100px;
+  margin-top: 60px;
+  margin-bottom: 40px;
 }
 
-.slider {
-  margin: 0 auto;
-  position: relative;
-  max-width: 800px;
-  width: 100%;
-  overflow: hidden;
-  border-radius: 10px;
+#partner-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 30px;
+  background-color: #f3f3f3;
 }
 
-.slides {
+.card {
+  height: 160px;
+  border: 2px solid #bdbdbd;
+  border-radius: 20px;
+  background-color: #f3f3f3;
   display: flex;
+  justify-content: center;
   align-items: center;
-  transition: transform 0.5s ease-in-out;
+  padding: 40px;
 }
 
-.slides img {
-  min-width: 100%;
+.card img {
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: contain;
-  flex-shrink: 0;
-}
-
-.ore5 button {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: rgba(0,0,0,0.5);
-  color: white;
-  border: none;
-  padding: 10px 15px;
-  cursor: pointer;
-  font-size: 24px;
-}
-
-.prev {
-  left: 10px;
-}
-
-.next {
-  right: 10px;
 }
 
 /* ore6 */
 .ore6 img {
-  width: 80%;
+  width: 100%;
   height: auto;
   display: block;
 }
@@ -362,43 +240,300 @@ text-align: center;
 .ore6-container {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  padding: 0px;
 }
 .ore6-container .ore6_1 {
-justify-self: end;
-border-top-left-radius: 25px;
-border-bottom-left-radius: 25px;
-width: 60%;
-position:relative;
-bottom: 80px;
+  justify-self: end;
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+  width: 60%;
+  position: relative;
+  bottom: 80px;
 }
 
 .ore6-container .ore6_2 {
-    justify-self: end;
-  border-top-left-radius: 25px;
-border-bottom-left-radius: 25px;
-width: 90%;
+  justify-self: end;
+  border-top-left-radius: 15px;
+  border-bottom-left-radius: 15px;
+  width: 90%;
 
-position:relative;
+  position: relative;
 }
 
 .ore6-container .ore6_3 {
-border-top-right-radius: 25px;
-border-bottom-right-radius: 25px;
-position:relative;
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
+  position: relative;
 }
 
 .ore6-container .ore6_4 {
-border-radius: 25px;
-margin-left: 40px;
-width: 90%;
-position:relative;
-top: 180px;
-
+  border-radius: 15px;
+  margin-left: 0px;
+  margin-left: 30px;
+  width: 90%;
+  position: relative;
+  top: 50px;
 }
 
-.ore6 h1{
-position: relative;
-margin-left: 90px;
-top: 530px;
-font-size: 400%
+.ore6 h1 {
+  position: relative;
+  font-size: 40px;
+  font-weight: 800;
+  padding: 0px 30px 30px 30px;
+  text-align: center;
+}
+
+/* Desktop styles */
+@media (min-width: 800px) {
+  /* ore1 */
+  .ore1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .ore1 {
+    position: relative;
+    display: block;
+    margin: 0 auto;
+    padding-top: 35px;
+  }
+
+  .ore1 .title-box {
+    position: absolute;
+    left: 70px;
+    top: 45px;
+  }
+
+  .ore1 h1 {
+    font-size: 60px;
+    font-weight: 800;
+  }
+
+  /* ore2 */
+  .ore2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: center;
+    padding: 0px 30px 0px 0px;
+  }
+
+  .ore2 h1 {
+    padding-bottom: 20px;
+    font-size: 40px;
+    font-weight: 800;
+  }
+
+  .ore2 img {
+    width: 90%;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    object-fit: cover;
+  }
+  /* ore3 */
+  .ore3 {
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 90% auto;
+    padding: 200px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .ore3 h1 {
+    font-size: 25px;
+    position: relative;
+    margin-bottom: 40px;
+  }
+
+  .ore3 h2 {
+    font-size: 35px;
+    background: white;
+    border-radius: 15px;
+    width: fit-content;
+    padding: 10px;
+  }
+
+  .ore3 {
+    background-image: url("../img/Redbackground.svg");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .ore3-container {
+    position: relative;
+    left: 0;
+  }
+
+  .ore3 h1 {
+    font-size: 2.2rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: white;
+  }
+
+  .ore3 h2 {
+    font-size: 2.4rem;
+    background: white;
+    border-radius: 15px;
+    width: fit-content;
+    padding: 12px 18px;
+    margin-bottom: 20px;
+  }
+
+  .ore3 ul {
+    padding-left: 24px;
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: white;
+  }
+
+  .ore3-profil {
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 240px;
+    height: 280px;
+    border-radius: 15px;
+
+    justify-self: center;
+  }
+
+  .ore3-profil img {
+    width: 120px;
+    height: auto;
+  }
+
+  .ore3-profil h3 {
+    font-size: 1.4rem;
+    padding-top: 15px;
+    color: #000000;
+    text-decoration: none;
+  }
+
+  .ore3 button {
+    background-color: #ffffff;
+    border: none;
+    padding: 11px 19px;
+    color: #000000;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 800;
+    margin-top: 20px;
+  }
+
+  .ore3-profil a {
+    text-decoration: none;
+    color: black;
+  }
+
+  /* ore4 */
+  .ore4 img {
+    display: block;
+    width: 100%;
+    margin-left: auto;
+    border-radius: 20px 0 0 20px;
+    height: 400px;
+  }
+
+  .ore4 {
+    background: #d9d9d9;
+    padding: 40px 0px 40px 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .ore4 h1 {
+    width: 400px;
+    font-weight: 800;
+    font-size: 40px;
+  }
+
+  .ore4 p {
+    font-size: 20px;
+  }
+
+  /*ore5*/
+  .ore5 {
+    text-align: center;
+    padding: 70px 50px;
+  }
+
+  .ore5 h1 {
+    font-size: 50px;
+  }
+
+  .ore5 .illustration {
+    width: 90%;
+    height: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+  }
+
+  /* ore6 */
+  .ore6 img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .ore6-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0px;
+  }
+  .ore6-container .ore6_1 {
+    justify-self: end;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    width: 50%;
+    position: relative;
+    bottom: 80px;
+  }
+
+  .ore6-container .ore6_2 {
+    justify-self: end;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    width: 80%;
+
+    position: relative;
+  }
+
+  .ore6-container .ore6_3 {
+    border-top-right-radius: 15px;
+    border-bottom-right-radius: 15px;
+    position: relative;
+    width: 80%;
+  }
+
+  .ore6-container .ore6_4 {
+    border-radius: 15px;
+    margin-left: 20px;
+    margin-left: 30px;
+    width: 80%;
+    position: relative;
+    top: 50px;
+  }
+
+  .ore6 h1 {
+    position: relative;
+    font-size: 50px;
+    font-weight: 800;
+    padding: 0px 30px 80px 30px;
+    text-align: center;
+  }
 }
